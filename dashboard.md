@@ -1,7 +1,7 @@
 
 # Duka Electronics H1 2026 Dashboard (Looker Studio)
 
-**Live dashboard (public link):** PASTE_YOUR_LOOKER_STUDIO_LINK_HERE
+**Live dashboard (public link):** https://datastudio.google.com/reporting/99c83819-8b51-4eee-8b12-5d615861b295
 
 ## Screenshots
 
